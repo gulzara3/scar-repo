@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "SCAR: Semantic Constraint Auditing and Repair for Synthetic Tabular Health Data"
+message: >-
+  This work is not yet published. The manuscript is currently submitted and
+  no formal citation is available. Please do not cite this repository as a
+  published paper. A full citation and DOI will be added on acceptance.
+type: software
+abstract: >-
+  SCAR is a generator-agnostic framework that mines integrity constraints from
+  real tabular health data, audits the output of a black-box generative model
+  against them, and repairs violating records in place by minimal-distortion
+  donor-pool resampling. This repository contains the implementation, the
+  released experimental results, and a script that recomputes every claim in the
+  accompanying manuscript.
+authors:
+  - name: "SCAR authors"
+    website: "https://github.com/gulzara3/scar"
+repository-code: "https://github.com/gulzara3/scar"
+license: MIT
+version: "1.0.0"
+date-released: "2026-08-06"
+keywords:
+  - synthetic data generation
+  - data quality
+  - integrity constraints
+  - constraint discovery
+  - data repair
+  - health informatics

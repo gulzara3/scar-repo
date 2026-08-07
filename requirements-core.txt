@@ -1,0 +1,5 @@
+# Minimal set to verify the released results and run the unit tests.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+pytest>=7.4

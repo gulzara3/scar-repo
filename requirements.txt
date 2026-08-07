@@ -1,0 +1,18 @@
+# Core — needed for scripts/verify_results.py and the unit tests
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+pytest>=7.4
+
+# Full pipeline — needed only to re-run the experiment end to end
+scikit-learn>=1.2
+xgboost>=1.7
+sdv>=1.9,<2
+ucimlrepo>=0.0.7
+pyarrow>=12
+torch>=2.0
+transformers>=4.38
+accelerate>=0.27
+be-great>=0.0.7

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# SCAR run outputs (results/ is tracked; run scratch is not)
+scar_runs/
+scar_local/
+*.lock
+RUN.lock
+
+# Data — never commit patient-level data
+data/*
+!data/README.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
